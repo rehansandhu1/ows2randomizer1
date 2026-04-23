@@ -1,7 +1,8 @@
-import React, { useState, useMemo } from 'react';
+import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Shield, Crosshair, Plus, X, Users, RefreshCw, AlertCircle } from 'lucide-react';
-import { HEROES, Hero, Role } from './data/heroes';
+import { HEROES } from './data/heroes';
+import type { Hero } from './data/heroes';
 
 type Format = 4 | 5 | 6;
 type RoleLimits = { tank: number; dps: number; support: number };
